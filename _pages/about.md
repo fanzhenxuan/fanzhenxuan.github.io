@@ -72,6 +72,7 @@ In the past, I focused on the efficient training and inference of LLMs and MLLMs
 <div style="height: 350px; overflow: auto; border: 1px solid #ccc; margin: 15px;">
 
 <ul>
+  <li><strong style="font-family: Consolas;">[12/2026]</strong>  🎉 <b style="color: rgb(231, 165, 65);">AAAI'27:</b> SportsEye has been accepted to AAAI 2027! 🎉 </li>
 <li>
   <strong style="font-family: Consolas;">[11/2026]</strong>
   📜 <b style="color: rgb(231, 165, 65);">Preprint:</b>
